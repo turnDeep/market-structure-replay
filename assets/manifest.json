@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "packaged_at": "2026-11-28T14:24:26.963513+00:00",
+  "packaged_at": "2026-12-03T05:17:03.173220+00:00",
   "automatic_refresh": true,
   "refresh_schedule": {
     "provider": "GitHub Actions",
@@ -16,29 +16,29 @@
       "symbol": "NQ=F",
       "asset": "nq.html.gz",
       "start": "2000-09-18",
-      "end": "2026-11-27",
-      "bars": 6590,
-      "snapshot_generated_at": "2026-11-28T14:16:10.085013+00:00",
+      "end": "2026-12-01",
+      "bars": 6592,
+      "snapshot_generated_at": "2026-12-03T05:04:25.383190+00:00",
       "strategy_status": "NOT_VALIDATED",
       "strategy_version": "v0.13",
-      "html_bytes": 12241641,
-      "html_sha256": "8c3dfcc4adaa6e50c38cea6f4eebf47108a3a92c883d4efad10ad98050e97cfe",
-      "gzip_bytes": 1593507,
-      "gzip_sha256": "fce13e575ebe499dd658e18e895fccba5573bb11d8a33f6bbbb363939a17187b",
-      "source_html_sha256": "1be0d0d90f052995aeeeb0249e4cf6a74c585ca6d452cbb504bc8ab19cfb0f61",
+      "html_bytes": 12247111,
+      "html_sha256": "6bc9869468d27ded607c41899cb415f449f1408707f7951dc7c99f379c6332f6",
+      "gzip_bytes": 1593811,
+      "gzip_sha256": "48f74c155679844a0879c65e890216adafb371958eefbdc2dc6f8f2b4ef28f94",
+      "source_html_sha256": "d14cd55ea1453cfeda6ec2b9fb2175a4fd5a5ba83c1e8acead196b33d74a7fbc",
       "reviewed_rows_unchanged": true,
       "queries": {
         "market_prices": {
-          "rows": 6590,
-          "rows_sha256": "40053d8e384ab5c26aee73a6649a75591d2e7788c311154aaa04c1422b5a3544"
+          "rows": 6592,
+          "rows_sha256": "10ce581bea7ce935753984834e8351219d8037954407dc646269c89d736e37af"
         },
         "primary_zones": {
-          "rows": 11450,
-          "rows_sha256": "9e12714d26145f2b7a776b5d3340e8b246dd82419d61d544155f4db285bdd57f"
+          "rows": 11453,
+          "rows_sha256": "af05216de26301c1504ae1d287351aea10654919d5f35988f96fd9b0898864f6"
         },
         "tactical_zones": {
-          "rows": 4211,
-          "rows_sha256": "be10ba4bdffa5b157583ff9fe1c2ab08f311af896a654c7b124b7426e4071004"
+          "rows": 4217,
+          "rows_sha256": "36a55fd42f6a4f58b26f1f29c35d418c9d61d9fa3bce065bdf3b4819853e1bdd"
         },
         "executions": {
           "rows": 76,
@@ -49,43 +49,43 @@
           "rows_sha256": "d9da4df52d2b959f45282a6f0c81dc390fe078aaa536932ed225c1a9c36a4aa8"
         },
         "daily_states": {
-          "rows": 6590,
-          "rows_sha256": "f5169f39b934513d96ce64c182698fd57707a373d9a7a992c1f63b21bb3b515a"
+          "rows": 6592,
+          "rows_sha256": "39570a348ef72b4beff743b9ea8bf3f81e41cde9c9f4730d57d436de92242318"
         }
       },
       "privacy_cleanup": "Absolute user-directory paths replaced with basenames in provenance only; reviewed query rows unchanged.",
       "data_quality": {
         "provisional_from_date": null,
-        "verified_through": "2026-11-27"
+        "verified_through": "2026-12-01"
       }
     },
     "es": {
       "symbol": "ES=F",
       "asset": "es.html.gz",
       "start": "2000-09-18",
-      "end": "2026-11-27",
-      "bars": 6604,
-      "snapshot_generated_at": "2026-11-28T14:24:21.266308+00:00",
+      "end": "2026-12-01",
+      "bars": 6606,
+      "snapshot_generated_at": "2026-12-03T05:16:56.179348+00:00",
       "strategy_status": "NOT_VALIDATED",
       "strategy_version": "v0.13",
-      "html_bytes": 12304485,
-      "html_sha256": "63984dfb2fece5d7fbe61ea4e506b0a40305279026ba672f453d9c3af16572fc",
-      "gzip_bytes": 1584904,
-      "gzip_sha256": "760d6503d620825b29df95b692e31a3599919120e3ac9748a4ae1f6b33528285",
-      "source_html_sha256": "4d3562881afb0b5e4cd74869e25e53281d8ce549676cbb77ea95ace6cbd22076",
+      "html_bytes": 12308319,
+      "html_sha256": "64b307f83d08d428f8c24e0a8c9dce0fdda775b7fdd7928a4c3dd1f14f81beb9",
+      "gzip_bytes": 1585282,
+      "gzip_sha256": "605bbb6231fd739ce8fcc9fcd3be21d641379f4286aa3ba0f8b02495907fd45b",
+      "source_html_sha256": "5a338e5dc79b898d67b26fcc4859442447c17590c4e00a2a1ae891621d48e1ef",
       "reviewed_rows_unchanged": true,
       "queries": {
         "market_prices": {
-          "rows": 6604,
-          "rows_sha256": "a54beef63b495130f8b4017588d6521ec10d66ec6d049558135c3bffb2c23fca"
+          "rows": 6606,
+          "rows_sha256": "81780c04e398efb68cb92d144a99821279be8e12ece2454b4931640af0c588a3"
         },
         "primary_zones": {
-          "rows": 11425,
-          "rows_sha256": "7356d4b3e7ed355b73779a0841d626c86f2becc337e1109f0197f7ec4b57530c"
+          "rows": 11429,
+          "rows_sha256": "f0581e8c3a32bf6f44f569f1761c68ee7901a9ac796a616c0fbb51ed68fbfc74"
         },
         "tactical_zones": {
-          "rows": 4274,
-          "rows_sha256": "bf2a35ab3c4218388efad86f431908a949a79e539bf2acfd89097edb5cba5237"
+          "rows": 4275,
+          "rows_sha256": "3d4c1bfbf15b6ab6a0bdb8f91bab80d0cc0443a4ca03c553acf153e442a5be23"
         },
         "executions": {
           "rows": 84,
@@ -96,14 +96,14 @@
           "rows_sha256": "ce764e5ff4fb5e287671dcdd9a1c32339ee4b6c2ae2b80b62f17dd9fce98a033"
         },
         "daily_states": {
-          "rows": 6604,
-          "rows_sha256": "359fcd49eba87a5643f7d201312a4e4b099510209eb7fd4dce9a0cd85f36312d"
+          "rows": 6606,
+          "rows_sha256": "ff2cb334919cb055aebd12ec11906eae696b9be6e54ba03bef4bb89911bbc673"
         }
       },
       "privacy_cleanup": "Absolute user-directory paths replaced with basenames in provenance only; reviewed query rows unchanged.",
       "data_quality": {
         "provisional_from_date": null,
-        "verified_through": "2026-11-27"
+        "verified_through": "2026-12-01"
       }
     }
   },

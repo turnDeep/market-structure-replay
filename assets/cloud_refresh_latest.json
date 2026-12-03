@@ -1,17 +1,17 @@
 {
-  "started_at_utc": "2026-11-28T14:07:55.087756+00:00",
+  "started_at_utc": "2026-12-03T04:53:01.462799+00:00",
   "mode": "refresh",
   "status": "PASS_STAGED_GENERATION",
   "markets": {
     "nq": {
       "fetch": {
         "symbol": "NQ=F",
-        "captured_at_utc": "2026-11-28T14:07:55.087756+00:00",
+        "captured_at_utc": "2026-12-03T04:53:01.462799+00:00",
         "provider": "yfinance / curl-cffi Chrome session",
         "source_timezone": "America/New_York",
-        "completed_cutoff": "2026-11-27",
+        "completed_cutoff": "2026-12-01",
         "request": {
-          "start": "2026-11-11",
+          "start": "2026-11-13",
           "interval": "1d",
           "auto_adjust": false,
           "back_adjust": false,
@@ -21,21 +21,11 @@
           "timeout": 30
         },
         "completed_rows": 12,
-        "source_end": "2026-11-27",
-        "excluded_in_progress": [],
+        "source_end": "2026-12-01",
+        "excluded_in_progress": [
+          "2026-12-02"
+        ],
         "overlap_revisions_not_applied": [
-          {
-            "date": "2026-11-11",
-            "fields": [
-              "volume"
-            ]
-          },
-          {
-            "date": "2026-11-12",
-            "fields": [
-              "volume"
-            ]
-          },
           {
             "date": "2026-11-13",
             "fields": [
@@ -71,6 +61,12 @@
             "fields": [
               "volume"
             ]
+          },
+          {
+            "date": "2026-11-27",
+            "fields": [
+              "volume"
+            ]
           }
         ],
         "retries": [],
@@ -78,21 +74,22 @@
           "yfinance": "1.2.0"
         },
         "provisional_saved_tail": null,
-        "verified_saved_end": "2026-11-25",
+        "verified_saved_end": "2026-11-27",
         "cutoff_policy": "Stricter of latest 17:00 America/Chicago boundary and strictly before the provider-local current date; no calendar interpolation"
       },
       "new_data": true,
-      "previous_end": "2026-11-25",
+      "previous_end": "2026-11-27",
       "replay_audit": {
         "status": "PASS_FROZEN_HISTORY_AND_CONFIGURATION",
-        "bars": 6590,
-        "previous_bars": 6589,
-        "end": "2026-11-27",
+        "bars": 6592,
+        "previous_bars": 6590,
+        "end": "2026-12-01",
         "new_days": [
-          "2026-11-27"
+          "2026-11-30",
+          "2026-12-01"
         ],
-        "appended_objects": 12,
-        "appended_contexts": 1,
+        "appended_objects": 16,
+        "appended_contexts": 2,
         "parallel": {
           "lane_count": 9,
           "backend": "process",
@@ -102,36 +99,36 @@
       "export_audit": {
         "status": "PASS_REPLAY_FACTS_AND_PRESERVED_REVIEWED_HISTORY",
         "preserved_rows": {
-          "market_prices": 6589,
-          "primary_zones": 11447,
-          "tactical_zones": 4210,
+          "market_prices": 6590,
+          "primary_zones": 11450,
+          "tactical_zones": 4211,
           "executions": 76,
           "decisions": 59,
-          "daily_states": 6589
+          "daily_states": 6590
         }
       },
       "view_audit": {
         "status": "PASS_DATA_VIEW_AND_LEDGER",
-        "checks": 26818,
+        "checks": 26826,
         "prefixComparisons": 6,
         "market": "nq",
-        "bars": 6590,
-        "end": "2026-11-27",
+        "bars": 6592,
+        "end": "2026-12-01",
         "upstream_detector_full_prefix_proof": false,
         "predictive_edge_validated": false,
         "browser_rendering": "not covered by this data checker; separate rendered review required"
       },
-      "end": "2026-11-27"
+      "end": "2026-12-01"
     },
     "es": {
       "fetch": {
         "symbol": "ES=F",
-        "captured_at_utc": "2026-11-28T14:07:55.087756+00:00",
+        "captured_at_utc": "2026-12-03T04:53:01.462799+00:00",
         "provider": "yfinance / curl-cffi Chrome session",
         "source_timezone": "America/New_York",
-        "completed_cutoff": "2026-11-27",
+        "completed_cutoff": "2026-12-01",
         "request": {
-          "start": "2026-11-11",
+          "start": "2026-11-13",
           "interval": "1d",
           "auto_adjust": false,
           "back_adjust": false,
@@ -141,21 +138,11 @@
           "timeout": 30
         },
         "completed_rows": 12,
-        "source_end": "2026-11-27",
-        "excluded_in_progress": [],
+        "source_end": "2026-12-01",
+        "excluded_in_progress": [
+          "2026-12-02"
+        ],
         "overlap_revisions_not_applied": [
-          {
-            "date": "2026-11-11",
-            "fields": [
-              "volume"
-            ]
-          },
-          {
-            "date": "2026-11-12",
-            "fields": [
-              "volume"
-            ]
-          },
           {
             "date": "2026-11-13",
             "fields": [
@@ -191,6 +178,12 @@
             "fields": [
               "volume"
             ]
+          },
+          {
+            "date": "2026-11-27",
+            "fields": [
+              "volume"
+            ]
           }
         ],
         "retries": [],
@@ -198,21 +191,22 @@
           "yfinance": "1.2.0"
         },
         "provisional_saved_tail": null,
-        "verified_saved_end": "2026-11-25",
+        "verified_saved_end": "2026-11-27",
         "cutoff_policy": "Stricter of latest 17:00 America/Chicago boundary and strictly before the provider-local current date; no calendar interpolation"
       },
       "new_data": true,
-      "previous_end": "2026-11-25",
+      "previous_end": "2026-11-27",
       "replay_audit": {
         "status": "PASS_FROZEN_HISTORY_AND_CONFIGURATION",
-        "bars": 6604,
-        "previous_bars": 6603,
-        "end": "2026-11-27",
+        "bars": 6606,
+        "previous_bars": 6604,
+        "end": "2026-12-01",
         "new_days": [
-          "2026-11-27"
+          "2026-11-30",
+          "2026-12-01"
         ],
-        "appended_objects": 18,
-        "appended_contexts": 1,
+        "appended_objects": 17,
+        "appended_contexts": 2,
         "parallel": {
           "lane_count": 9,
           "backend": "process",
@@ -222,26 +216,26 @@
       "export_audit": {
         "status": "PASS_REPLAY_FACTS_AND_PRESERVED_REVIEWED_HISTORY",
         "preserved_rows": {
-          "market_prices": 6603,
-          "primary_zones": 11423,
-          "tactical_zones": 4271,
+          "market_prices": 6604,
+          "primary_zones": 11425,
+          "tactical_zones": 4274,
           "executions": 84,
           "decisions": 66,
-          "daily_states": 6603
+          "daily_states": 6604
         }
       },
       "view_audit": {
         "status": "PASS_DATA_VIEW_AND_LEDGER",
-        "checks": 26942,
+        "checks": 26950,
         "prefixComparisons": 6,
         "market": "es",
-        "bars": 6604,
-        "end": "2026-11-27",
+        "bars": 6606,
+        "end": "2026-12-01",
         "upstream_detector_full_prefix_proof": false,
         "predictive_edge_validated": false,
         "browser_rendering": "not covered by this data checker; separate rendered review required"
       },
-      "end": "2026-11-27"
+      "end": "2026-12-01"
     }
   },
   "strategy_parameters_changed": false,
@@ -253,12 +247,13 @@
       "2026-10-30",
       "2026-11-06",
       "2026-11-13",
-      "2026-11-20"
+      "2026-11-20",
+      "2026-11-27"
     ],
     "stored_last": "2026-10-23"
   },
   "published": false,
-  "finished_at_utc": "2026-11-28T14:24:26.963533+00:00",
+  "finished_at_utc": "2026-12-03T05:17:03.173242+00:00",
   "changed_markets": [
     "nq",
     "es"

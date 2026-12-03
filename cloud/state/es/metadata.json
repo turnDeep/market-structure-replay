@@ -2,10 +2,10 @@
   "implementation": "nq_ict_campaign_proposal_0.11",
   "verification_status": "NOT_VALIDATED",
   "run_status": "completed_replay_only",
-  "as_of": "2026-11-27",
-  "daily_rows": 6604,
+  "as_of": "2026-12-01",
+  "daily_rows": 6606,
   "start": "2000-09-18T00:00:00",
-  "end": "2026-11-27T00:00:00",
+  "end": "2026-12-01T00:00:00",
   "campaign_config": {
     "confirmed_entry_mode": "structure_or_retest",
     "enable_post_structure_retest": true,
@@ -206,19 +206,19 @@
   "input_hashes": {
     "prices": {
       "path": "prices.csv",
-      "sha256": "a13d1240298705c5251f9d7fb746de101219d302e263a0b8f95a6ecadb1a4afc"
+      "sha256": "147f8f53f20900a5a464400aa38f96281384f3154ac92a4cd290543421c67460"
     },
     "objects": {
       "path": "objects.csv",
-      "sha256": "984c422807edeaa9c80c9e300cd64cb741e95a64964533225e6b13df6d9c88cf"
+      "sha256": "d873721ee94022ed6a6b61a8a291ca0399a43fdfe7ee0bdf57624c02ae68f02d"
     },
     "contexts": {
       "path": "contexts.csv",
-      "sha256": "5524d2ebf78c9154a8453b3b5d0666aa263489ffbda731c898121905f632e71e"
+      "sha256": "76076eac7e58badbf823b1fdaa18e3530405538ab892a9eaa2fc857b7983883c"
     },
     "calendar": {
       "path": "calendar.json",
-      "sha256": "729376087dedc3f0bc42fe36da0c29bbac67a99c29bee21af9c419527b493e10"
+      "sha256": "0b31fc959fe272c16b227f107790d421f3fe31c9e2baaa9bad9ffa4e02a34378"
     },
     "config": {
       "path": "config.json",
@@ -358,13 +358,13 @@
     "This proposal has no unconditional breakout-chase BUY, initial always-long entry or account-level monetary risk halt.",
     "No probabilities, unseen superiority, prefix invariance or ideal-date matches are asserted."
   ],
-  "processed_bars": 6604,
+  "processed_bars": 6606,
   "output_counts": {
     "trades.jsonl": 42,
     "execution_events.jsonl": 126,
-    "close_plans.jsonl": 6604,
-    "daily_states.jsonl": 6604,
-    "daily_mtm.jsonl": 6604,
+    "close_plans.jsonl": 6606,
+    "daily_states.jsonl": 6606,
+    "daily_mtm.jsonl": 6606,
     "entry_audit.jsonl": 8384,
     "gate_events.jsonl": 84,
     "tracker_events.jsonl": 12585,
@@ -377,10 +377,10 @@
     "sell_execution_links.jsonl": 24,
     "position_evidence.jsonl": 2224,
     "support_reaction_events.jsonl": 7713,
-    "independent_support_events.jsonl": 64898,
+    "independent_support_events.jsonl": 64908,
     "independent_early_candidates.jsonl": 2194,
     "independent_confirmed_candidates.jsonl": 969,
-    "continuation_events.jsonl": 2348,
+    "continuation_events.jsonl": 2349,
     "continuation_candidates.jsonl": 243,
     "recovery_events.jsonl": 156,
     "recovery_candidates.jsonl": 156,
@@ -388,9 +388,9 @@
     "support_selection.jsonl": 4192,
     "post_sell_path_events.jsonl": 3775,
     "path_events.jsonl": 7217,
-    "path_links.jsonl": 50039,
-    "daily_evidence.jsonl": 24526,
-    "tactical_zone_events.jsonl": 4274,
+    "path_links.jsonl": 50045,
+    "daily_evidence.jsonl": 24530,
+    "tactical_zone_events.jsonl": 4275,
     "major_top_events.jsonl": 2954,
     "double_top_events.jsonl": 3740,
     "double_top_major_diagnostics.jsonl": 0,
@@ -398,14 +398,14 @@
     "major_reversal_events.jsonl": 31,
     "major_structure_events.jsonl": 1010,
     "ob_structural_role_events.jsonl": 650,
-    "upward_leg_ob_events.jsonl": 1697,
+    "upward_leg_ob_events.jsonl": 1698,
     "raw_major_sell_candidates.jsonl": 43,
     "sell_representative_events.jsonl": 35,
     "market_cycle_events.jsonl": 50,
     "market_episode_events.jsonl": 1523,
-    "daily_source_counts.jsonl": 6604,
-    "primary_zone_state_events.jsonl": 11425,
-    "pivot_confirmation_events.jsonl": 5276,
+    "daily_source_counts.jsonl": 6606,
+    "primary_zone_state_events.jsonl": 11429,
+    "pivot_confirmation_events.jsonl": 5278,
     "shared_early_candidates.jsonl": 3144,
     "shared_confirmed_candidates.jsonl": 1036,
     "major_sell_candidates.jsonl": 31
@@ -434,8 +434,8 @@
     "publication_lag_days": 7,
     "reason_blocked": "nfci_tightening_persistent",
     "reason_clear": "nfci_regime_clear",
-    "data_rows": 2916,
+    "data_rows": 2917,
     "data_start": "1971-01-08",
-    "data_end": "2026-11-20"
+    "data_end": "2026-11-27"
   }
 }
