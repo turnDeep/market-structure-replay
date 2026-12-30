@@ -2,10 +2,10 @@
   "implementation": "nq_ict_campaign_proposal_0.11",
   "verification_status": "NOT_VALIDATED",
   "run_status": "completed_replay_only",
-  "as_of": "2026-12-28",
-  "daily_rows": 6624,
+  "as_of": "2026-12-29",
+  "daily_rows": 6625,
   "start": "2000-09-18T00:00:00",
-  "end": "2026-12-28T00:00:00",
+  "end": "2026-12-29T00:00:00",
   "campaign_config": {
     "confirmed_entry_mode": "structure_or_retest",
     "enable_post_structure_retest": true,
@@ -206,7 +206,7 @@
   "input_hashes": {
     "prices": {
       "path": "prices.csv",
-      "sha256": "ec4341446ae0a75e7ded3b3de716320986d4ea1d70bab01e357fdb31fd042dbd"
+      "sha256": "8010201cbb2de650b147e48b4be612721d719a74f53979c87a48504606ad6885"
     },
     "objects": {
       "path": "objects.csv",
@@ -214,11 +214,11 @@
     },
     "contexts": {
       "path": "contexts.csv",
-      "sha256": "ac793febe800e954ec3d5bf7a75918e60263443d5fed101b79f305f10ac3b0d3"
+      "sha256": "eabc45a46318276c43139145b4bea39becd9a90380483d27a363bfe07664a6cc"
     },
     "calendar": {
       "path": "calendar.json",
-      "sha256": "b2befe744aa05869100d91309633d91adb87991c00a223c32f8c952286510538"
+      "sha256": "a785ad68b014da58f2e306d7df0440b9f841dda7051f082129d3240035ad0b9d"
     },
     "config": {
       "path": "config.json",
@@ -358,13 +358,13 @@
     "This proposal has no unconditional breakout-chase BUY, initial always-long entry or account-level monetary risk halt.",
     "No probabilities, unseen superiority, prefix invariance or ideal-date matches are asserted."
   ],
-  "processed_bars": 6624,
+  "processed_bars": 6625,
   "output_counts": {
     "trades.jsonl": 42,
     "execution_events.jsonl": 127,
-    "close_plans.jsonl": 6624,
-    "daily_states.jsonl": 6624,
-    "daily_mtm.jsonl": 6624,
+    "close_plans.jsonl": 6625,
+    "daily_states.jsonl": 6625,
+    "daily_mtm.jsonl": 6625,
     "entry_audit.jsonl": 8426,
     "gate_events.jsonl": 85,
     "tracker_events.jsonl": 12620,
@@ -389,7 +389,7 @@
     "post_sell_path_events.jsonl": 3796,
     "path_events.jsonl": 7240,
     "path_links.jsonl": 50155,
-    "daily_evidence.jsonl": 24578,
+    "daily_evidence.jsonl": 24581,
     "tactical_zone_events.jsonl": 4286,
     "major_top_events.jsonl": 2954,
     "double_top_events.jsonl": 3740,
@@ -403,9 +403,9 @@
     "sell_representative_events.jsonl": 35,
     "market_cycle_events.jsonl": 50,
     "market_episode_events.jsonl": 1526,
-    "daily_source_counts.jsonl": 6624,
-    "primary_zone_state_events.jsonl": 11462,
-    "pivot_confirmation_events.jsonl": 5291,
+    "daily_source_counts.jsonl": 6625,
+    "primary_zone_state_events.jsonl": 11464,
+    "pivot_confirmation_events.jsonl": 5292,
     "shared_early_candidates.jsonl": 3153,
     "shared_confirmed_candidates.jsonl": 1043,
     "major_sell_candidates.jsonl": 31
