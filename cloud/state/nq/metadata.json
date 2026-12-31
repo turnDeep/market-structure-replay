@@ -1,7 +1,7 @@
 {
-  "daily_rows": 6611,
+  "daily_rows": 6612,
   "start": "2000-09-18T00:00:00",
-  "end": "2026-12-29T00:00:00",
+  "end": "2026-12-30T00:00:00",
   "campaign_config": {
     "confirmed_entry_mode": "structure_or_retest",
     "enable_post_structure_retest": true,
@@ -193,19 +193,19 @@
   "input_hashes": {
     "prices": {
       "path": "prices.csv",
-      "sha256": "56677038ef366b179d7f7ab456491ffe04a0f8be0ebf89bfee696ff48413ae16"
+      "sha256": "60588f514f1cc047916aed70667b815c0e79aac56a876460ac18a8cdef407e5f"
     },
     "objects": {
       "path": "objects.csv",
-      "sha256": "8a0b47e4f9964ecceff09c220866cb5337b5c3eb5475d3be4537b6e0caac1af6"
+      "sha256": "cfa40cbf193faace55b1be429b4384fd1be823954fa57594f6cf35bfadf012bc"
     },
     "contexts": {
       "path": "contexts.csv",
-      "sha256": "6aabff737c415db8c6c9277746018cb6cfa6bb63c7dec54b7d4a924932d2497a"
+      "sha256": "a63363efc3fe8dcc226410481f7cd3deab48cb1362d3b2b6e8f72d03147995cf"
     },
     "calendar": {
       "path": "calendar.json",
-      "sha256": "28a39e7eea3b4788caa2e3fd99aa9c48b1b5195221858514f5c2b5ca0a45067a"
+      "sha256": "be140b8c5f1f0a0913f297309cfd32e74960fc3fc02e530c7259cf85e0475c99"
     },
     "config": {
       "path": "config.json",
@@ -241,8 +241,8 @@
     "publication_lag_days": 7,
     "reason_blocked": "nfci_tightening_persistent",
     "reason_clear": "nfci_regime_clear",
-    "data_rows": 2920,
+    "data_rows": 2921,
     "data_start": "1971-01-08",
-    "data_end": "2026-12-18"
+    "data_end": "2026-12-25"
   }
 }
